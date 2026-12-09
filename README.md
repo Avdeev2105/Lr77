@@ -17,7 +17,7 @@ int task3() {
 	
     int month, year;
 	
-    int vis = 0; // Флаг високосного года (0 - нет, 1 - да)
+    int vis = 0; 
 	
     printf("Введите номер месяца (1-12): ");
 	
@@ -35,32 +35,32 @@ int task3() {
 	
     switch (month) {
 	
-    case 1: // Январь
+    case 1:
 	
-    case 3: // Март
+    case 3: 
 	
-    case 5: // Май
+    case 5: 
 	
-    case 7: // Июль
+    case 7: 
 	
-    case 8: // Август
+    case 8: 
 	
-    case 10: // Октябрь
+    case 10: 
 	
-    case 12: // Декабрь
+    case 12: 
 	
         printf("В этом месяце 31 день.\n");
 		
         break;
 		
 
-    case 4: // Апрель
+    case 4: 
 	
-    case 6: // Июнь
+    case 6: 
 	
-    case 9: // Сентябрь
+    case 9: 
 	
-    case 11: // Ноябрь
+    case 11: 
 	
          printf("В этом месяце 30 дней.\n");
 		 
