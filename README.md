@@ -6,7 +6,8 @@
 
 **БЛОК СХЕМА:**
 
-<img width="1192" height="1672" alt="image" src="https://github.com/user-attachments/assets/078168eb-fc49-42b6-8933-2e2baf2a3b82" />
+<img width="1192" height="1672" alt="image" src="https://github.com/user-attachments/assets/a95683ed-4c70-4926-a823-29ed8b8c50d7" />
+
 
 
 **КОНТРОЛЬНЫЙ ПРИМЕР :**
