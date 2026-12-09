@@ -78,7 +78,7 @@
          break;
 		 
 
-    case 2: // Февраль
+    case 2: 
 	
         if (vis) {
 		
